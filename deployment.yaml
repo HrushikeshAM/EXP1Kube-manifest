@@ -12,8 +12,8 @@ spec:
       labels:
         app: exp1
     spec:
-      containers:
+      containers: 
       - name: exp1
-        image: <dockerhub-username>/exp1-app:latest
+        image: hrushi242001/exp1-app:latest
         ports:
         - containerPort: 3000
